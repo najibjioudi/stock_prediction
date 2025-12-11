@@ -1,0 +1,17 @@
+streamlit>=1.20
+yfinance>=0.2.24
+numpy>=1.24
+pandas>=2.0
+plotly>=5.15
+scikit-learn>=1.2
+tensorflow>=2.12
+matplotlib>=3.7
+python-dateutil
+pytz
+joblib
+SpeechRecognition>=3.8.1    # optional, for voice input
+pyttsx3>=2.90               # optional, for TTS offline
+mcp
+ollama
+gTTS
+playsound==1.2.2
